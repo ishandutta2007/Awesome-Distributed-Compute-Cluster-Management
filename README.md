@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Databricks Cluster Management & Serverless Compute](https://databricks.com)**  
-
-  Managed unified analytics and AI compute platform offering auto-scaling all-purpose and job clusters, Photon vectorized execution, GPU pools, and instant serverless SQL/notebook compute.
-
-
-
-- **[Anyscale](https://anyscale.com)**  
-
-  Managed cloud platform built by the creators of Ray for scaling distributed AI/ML training, fine-tuning, batch inference, and Ray Serve applications with automated cluster lifecycle and fault tolerance.
-
-
-
-- **[Coiled](https://coiled.io)**  
-
-  Cloud-hosted compute platform that spins up ephemeral, auto-scaling Dask and Python clusters in AWS, GCP, and Azure in seconds for large-scale tabular and scientific workloads.
-
-
-
-- **[CAST AI](https://cast.ai)**  
-
-  Autonomous Kubernetes automation and cost-optimization platform providing real-time node autoscaling, automated bin-packing, Spot instance fallback, and GPU workload optimization.
-
-
-
-- **[Spot by NetApp (Ocean & Elastigroup)](https://spot.io)**  
-
-  CloudOps automation platform using predictive analytics to run containerized and stateful compute clusters reliably on discounted Spot and Preemptible cloud instances.
-
-
-
-- **[Amazon EMR (Elastic MapReduce)](https://amazon.com)**  
-
-  Managed cloud big-data platform for running distributed Apache Spark, Hive, Presto, Trino, and Flink clusters across EC2, EKS, and serverless compute environments.
-
-
-
-- **[Managed Kubernetes (Google GKE, Amazon EKS, Azure AKS)](https://google.com)**  
-
-  Enterprise managed Kubernetes control planes offering node auto-provisioning, TPU/GPU slice scheduling, multi-cluster fleet management, and autoscaling compute tiers.
-
-
-
-- **[Modal](https://modal.com)**  
-
-  Serverless cloud compute platform allowing Python developers to run distributed GPU workloads, parallel batch jobs, and inference endpoints in milliseconds via simple code decorators.
-
-
-
-- **[RunPod](https://runpod.io)**  
-
-  Distributed GPU cloud platform providing on-demand and spot GPU pods, serverless autoscaling GPU endpoints, and custom container orchestration for AI training and inference.
-
-
-
-- **[SkyPilot (Hosted / Managed Control Plane & Multi-Cloud Broker)](https://skypilot.co)**  
-
-  Multi-cloud AI and batch compute orchestration layer that automatically finds the cheapest available GPUs/CPUs across clouds, provisions clusters, and handles spot preemptions.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Managed Kubernetes (Google GKE, Amazon EKS, Azure AKS)](https://google.com)** | Enterprise managed Kubernetes control planes offering node auto-provisioning, TPU/GPU slice scheduling, multi-cluster fleet management, and autoscaling compute tiers. | **$0.10/cluster/hr** (~$73/mo) for GKE, EKS, and AKS Standard; **$0/hr** for AKS Free Tier | **GKE:** $74.40/mo credit (covers 1 Zonal/Autopilot cluster). **AKS:** Forever-free control plane (no uptime SLA). **EKS:** No free control plane (billed from hour 1; 12-mo AWS Free Tier covers 750 hrs/mo `t2/t3.micro`). | **$128.7B+** AWS annual revenue; $2T–$3T+ parent market caps |
+| **[Amazon EMR (Elastic MapReduce)](https://amazon.com)** | Managed cloud big-data platform for running distributed Apache Spark, Hive, Presto, Trino, and Flink clusters across EC2, EKS, and serverless compute environments. | **~$0.011/hr** EMR fee + EC2, or EMR Serverless from **$0.0526/vCPU-hr** + **$0.0058/GB-hr** | **No dedicated EMR free tier**; 12-month AWS Free Tier covers 750 hrs/mo EC2 `t2/t3.micro` & 5GB S3 for supporting resources. | **$128.7B** AWS annual revenue (2025) |
+| **[Databricks Cluster Management & Serverless Compute](https://databricks.com)** | Managed unified analytics and AI compute platform offering auto-scaling all-purpose and job clusters, Photon vectorized execution, GPU pools, and instant serverless SQL/notebook compute. | **$0.07/DBU** (AI/Serving) & **$0.15/DBU** (Data Engineering Jobs) + cloud compute | **28-day Free Trial** with up to **$400** in credits; **Free Edition** forever free for personal/learning (capped at 5 concurrent jobs, 2X-Small SQL warehouse, daily quota). | **$236B** valuation ($8B+ revenue run-rate) |
+| **[Modal](https://modal.com)** | Serverless cloud compute platform allowing Python developers to run distributed GPU workloads, parallel batch jobs, and inference endpoints in milliseconds via simple code decorators. | **$0/mo** Starter + per-second metered compute; Team from **$250/mo** + metered compute | **$30/month** in free compute credits forever on Starter plan (excludes per-token Model APIs). | **$15.75B** valuation (~$1B annualized revenue) |
+| **[Spot by NetApp (Ocean & Elastigroup)](https://spot.io)** | CloudOps automation platform using predictive analytics to run containerized and stateful compute clusters reliably on discounted Spot and Preemptible cloud instances. | **% of cloud spend/savings** managed (custom enterprise); API/dev entry from **$0** | **Free API/prototyping tier** (10 req/min, 1,000 req/month); **30-day free trial** for select NetApp cloud services. | **$6.93B** annual revenue (NetApp) |
+| **[Anyscale](https://anyscale.com)** | Managed cloud platform built by the creators of Ray for scaling distributed AI/ML training, fine-tuning, batch inference, and Ray Serve applications with automated cluster lifecycle and fault tolerance. | **Pay-as-you-go per instance-hour** (cloud compute + Anyscale platform metering) | **$100–$500** in introductory free trial credits for new users (no permanent free compute tier). | **$1.0B–$2.5B** valuation (~$100M–$300M est. ARR) |
+| **[RunPod](https://runpod.io)** | Distributed GPU cloud platform providing on-demand and spot GPU pods, serverless autoscaling GPU endpoints, and custom container orchestration for AI training and inference. | **$0.16/hr** (RTX A5000 Community Cloud) / **$0.27/hr** (Secure Cloud); per-second billing | Up to **$25** introductory promotional credits for new accounts (no permanent free tier; $80/hr default spend cap). | **$1.0B** valuation ($240M–$325M+ ARR) |
+| **[CAST AI](https://cast.ai)** | Autonomous Kubernetes automation and cost-optimization platform providing real-time node autoscaling, automated bin-packing, Spot instance fallback, and GPU workload optimization. | From **$200/mo** (entry monitoring) or **custom %** of cloud spend/savings managed | **Forever-free read-only tier** for Cost Monitoring, Cluster Analysis, and Savings Reports (no credit card required). | **$1.0B+** valuation (~$60M est. revenue) |
+| **[SkyPilot (Hosted / Managed Control Plane & Multi-Cloud Broker)](https://skypilot.co)** | Multi-cloud AI and batch compute orchestration layer that automatically finds the cheapest available GPUs/CPUs across clouds, provisions clusters, and handles spot preemptions. | **$0** (Open-source CLI); **Custom/quote-based** for Commercial SkyPilot Platform | **Forever-free** Apache 2.0 open-source core with unlimited local/BYOC orchestration. | **$100M–$250M** est. valuation ($20M Seed) |
+| **[Coiled](https://coiled.io)** | Cloud-hosted compute platform that spins up ephemeral, auto-scaling Dask and Python clusters in AWS, GCP, and Azure in seconds for large-scale tabular and scientific workloads. | **$100/mo** Basic (2 seats, $100 usage allowance) or **$0.05/CPU-hr**; Pro **$500/mo** (6 seats) | **Forever-free tier** with **$25/mo** usage (~500 CPU-hrs) in own cloud or **$10/mo** (~200 CPU-hrs) in Coiled cloud (1 seat, 1 workspace, no overages). | **Private** ($21M Series A; valuation/revenue undisclosed) |
 
 
 
