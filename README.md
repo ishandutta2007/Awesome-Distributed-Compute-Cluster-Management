@@ -69,81 +69,81 @@ The global **Cloud HPC & Distributed Compute** market is estimated at **$34.6B�
 
 ## 🐙 Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[Kubernetes (`kubernetes/kubernetes`)](https://github.com/kubernetes/kubernetes)** [![GitHub stars](https://img.shields.io/github/stars/kubernetes/kubernetes?style=social&color=white)](https://github.com/kubernetes/kubernetes/stargazers)  
+- **[Kubernetes (`kubernetes/kubernetes`)](https://github.com/kubernetes/kubernetes)** [![GitHub_Stars](https://img.shields.io/github/stars/kubernetes/kubernetes?style=social&color=white)](https://github.com/kubernetes/kubernetes/stargazers)  
   Industry-standard open-source container orchestration system for automating deployment, scaling, and management of distributed compute clusters.
 
-- **[Apache Spark (`apache/spark`)](https://github.com/apache/spark)** [![GitHub stars](https://img.shields.io/github/stars/apache/spark?style=social&color=white)](https://github.com/apache/spark/stargazers)  
+- **[Apache Spark (`apache/spark`)](https://github.com/apache/spark)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/spark?style=social&color=white)](https://github.com/apache/spark/stargazers)  
   Industry-standard open-source unified analytics engine for large-scale distributed data processing, SQL, streaming, and ML across Kubernetes, YARN, and standalone clusters.
 
-- **[Ray (`ray-project/ray`)](https://github.com/ray-project/ray)** [![GitHub stars](https://img.shields.io/github/stars/ray-project/ray?style=social&color=white)](https://github.com/ray-project/ray/stargazers)  
+- **[Ray (`ray-project/ray`)](https://github.com/ray-project/ray)** [![GitHub_Stars](https://img.shields.io/github/stars/ray-project/ray?style=social&color=white)](https://github.com/ray-project/ray/stargazers)  
   Flagship open-source unified compute framework for scaling Python and AI workloads—providing distributed actors, Ray Train, Ray Data, Ray Tune, and Ray Serve across multi-node CPU/GPU clusters.
 
-- **[Celery (`celery/celery`)](https://github.com/celery/celery)** [![GitHub stars](https://img.shields.io/github/stars/celery/celery?style=social&color=white)](https://github.com/celery/celery/stargazers)  
+- **[Celery (`celery/celery`)](https://github.com/celery/celery)** [![GitHub_Stars](https://img.shields.io/github/stars/celery/celery?style=social&color=white)](https://github.com/celery/celery/stargazers)  
   Battle-tested open-source distributed task queue ecosystem for Python enabling horizontally scalable background compute workers backed by Redis, RabbitMQ, or SQS.
 
-- **[Apache Flink (`apache/flink`)](https://github.com/apache/flink)** [![GitHub stars](https://img.shields.io/github/stars/apache/flink?style=social&color=white)](https://github.com/apache/flink/stargazers)  
+- **[Apache Flink (`apache/flink`)](https://github.com/apache/flink)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/flink?style=social&color=white)](https://github.com/apache/flink/stargazers)  
   Open-source framework and distributed processing engine for stateful computations over unbounded and bounded data streams.
 
-- **[Temporal (`temporalio/temporal`)](https://github.com/temporalio/temporal)** [![GitHub stars](https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white)](https://github.com/temporalio/temporal/stargazers)  
+- **[Temporal (`temporalio/temporal`)](https://github.com/temporalio/temporal)** [![GitHub_Stars](https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white)](https://github.com/temporalio/temporal/stargazers)  
   Open-source durable execution platform orchestrating long-running, fault-tolerant distributed compute workflows, retries, and state recovery across worker fleets.
 
-- **[Nomad (`hashicorp/nomad`)](https://github.com/hashicorp/nomad)** [![GitHub stars](https://img.shields.io/github/stars/hashicorp/nomad?style=social&color=white)](https://github.com/hashicorp/nomad/stargazers)  
+- **[Nomad (`hashicorp/nomad`)](https://github.com/hashicorp/nomad)** [![GitHub_Stars](https://img.shields.io/github/stars/hashicorp/nomad?style=social&color=white)](https://github.com/hashicorp/nomad/stargazers)  
   Simple, single-binary open-source workload orchestrator capable of scheduling containerized, non-containerized, GPU, and batch compute jobs across multi-region clusters.
 
-- **[Apache Hadoop & YARN (`apache/hadoop`)](https://github.com/apache/hadoop)** [![GitHub stars](https://img.shields.io/github/stars/apache/hadoop?style=social&color=white)](https://github.com/apache/hadoop/stargazers)  
+- **[Apache Hadoop & YARN (`apache/hadoop`)](https://github.com/apache/hadoop)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/hadoop?style=social&color=white)](https://github.com/apache/hadoop/stargazers)  
   Foundational open-source distributed storage and cluster resource management framework (YARN) for large-scale big-data processing.
 
-- **[Dask (`dask/dask`)](https://github.com/dask/dask)** [![GitHub stars](https://img.shields.io/github/stars/dask/dask?style=social&color=white)](https://github.com/dask/dask/stargazers)  
+- **[Dask (`dask/dask`)](https://github.com/dask/dask)** [![GitHub_Stars](https://img.shields.io/github/stars/dask/dask?style=social&color=white)](https://github.com/dask/dask/stargazers)  
   Flexible open-source parallel computing library for Python that scales NumPy, pandas, and scikit-learn workflows from single laptops to thousand-node distributed clusters.
 
-- **[SkyPilot (`skypilot-org/skypilot`)](https://github.com/skypilot-org/skypilot)** [![GitHub stars](https://img.shields.io/github/stars/skypilot-org/skypilot?style=social&color=white)](https://github.com/skypilot-org/skypilot/stargazers)  
+- **[SkyPilot (`skypilot-org/skypilot`)](https://github.com/skypilot-org/skypilot)** [![GitHub_Stars](https://img.shields.io/github/stars/skypilot-org/skypilot?style=social&color=white)](https://github.com/skypilot-org/skypilot/stargazers)  
   Open-source framework for running LLMs, AI, and batch jobs on any cloud or Kubernetes cluster—automatically provisioning instances, syncing data, and recovering from spot preemptions.
 
-- **[KEDA (`kedacore/keda`)](https://github.com/kedacore/keda)** [![GitHub stars](https://img.shields.io/github/stars/kedacore/keda?style=social&color=white)](https://github.com/kedacore/keda/stargazers)  
+- **[KEDA (`kedacore/keda`)](https://github.com/kedacore/keda)** [![GitHub_Stars](https://img.shields.io/github/stars/kedacore/keda?style=social&color=white)](https://github.com/kedacore/keda/stargazers)  
   CNCF graduated open-source component enabling event-driven autoscaling (including scale-to-zero) for distributed worker clusters based on Kafka lag, SQS queues, Prometheus metrics, and GPU utilization.
 
-- **[Cluster Autoscaler (`kubernetes/autoscaler`)](https://github.com/kubernetes/autoscaler)** [![GitHub stars](https://img.shields.io/github/stars/kubernetes/autoscaler?style=social&color=white)](https://github.com/kubernetes/autoscaler/stargazers)  
+- **[Cluster Autoscaler (`kubernetes/autoscaler`)](https://github.com/kubernetes/autoscaler)** [![GitHub_Stars](https://img.shields.io/github/stars/kubernetes/autoscaler?style=social&color=white)](https://github.com/kubernetes/autoscaler/stargazers)  
   Standard open-source Kubernetes component that automatically adjusts the size of cloud node groups when pods fail to schedule due to insufficient resources or when nodes are underutilized.
 
-- **[Karpenter (`aws/karpenter-provider-aws`)](https://github.com/aws/karpenter-provider-aws)** [![GitHub stars](https://img.shields.io/github/stars/aws/karpenter-provider-aws?style=social&color=white)](https://github.com/aws/karpenter-provider-aws/stargazers)  
+- **[Karpenter (`aws/karpenter-provider-aws`)](https://github.com/aws/karpenter-provider-aws)** [![GitHub_Stars](https://img.shields.io/github/stars/aws/karpenter-provider-aws?style=social&color=white)](https://github.com/aws/karpenter-provider-aws/stargazers)  
   High-performance open-source Kubernetes node autoscaler that dynamically provisions right-sized, just-in-time compute instances (including Spot and GPU nodes) based on unschedulable pod constraints.
 
-- **[GPUStack (`gpustack/gpustack`)](https://github.com/gpustack/gpustack)** [![GitHub stars](https://img.shields.io/github/stars/gpustack/gpustack?style=social&color=white)](https://github.com/gpustack/gpustack/stargazers)  
+- **[GPUStack (`gpustack/gpustack`)](https://github.com/gpustack/gpustack)** [![GitHub_Stars](https://img.shields.io/github/stars/gpustack/gpustack?style=social&color=white)](https://github.com/gpustack/gpustack/stargazers)  
   Open-source GPU cluster manager for running distributed AI models across heterogeneous GPU and CPU worker nodes with unified OpenAI-compatible APIs.
 
-- **[Volcano (`volcano-sh/volcano`)](https://github.com/volcano-sh/volcano)** [![GitHub stars](https://img.shields.io/github/stars/volcano-sh/volcano?style=social&color=white)](https://github.com/volcano-sh/volcano/stargazers)  
+- **[Volcano (`volcano-sh/volcano`)](https://github.com/volcano-sh/volcano)** [![GitHub_Stars](https://img.shields.io/github/stars/volcano-sh/volcano?style=social&color=white)](https://github.com/volcano-sh/volcano/stargazers)  
   CNCF open-source batch system built on Kubernetes offering gang scheduling, fair-share queues, topology-aware GPU scheduling, and native integrations for Spark, Ray, PyTorch, and TensorFlow.
 
-- **[HAMi (`Project-HAMi/HAMi`)](https://github.com/Project-HAMi/HAMi)** [![GitHub stars](https://img.shields.io/github/stars/Project-HAMi/HAMi?style=social&color=white)](https://github.com/Project-HAMi/HAMi/stargazers)  
+- **[HAMi (`Project-HAMi/HAMi`)](https://github.com/Project-HAMi/HAMi)** [![GitHub_Stars](https://img.shields.io/github/stars/Project-HAMi/HAMi?style=social&color=white)](https://github.com/Project-HAMi/HAMi/stargazers)  
   Open-source all-in-one Kubernetes device plugin enabling fractional GPU sharing, vGPU memory isolation, and multi-vendor accelerator scheduling.
 
-- **[Slurm Workload Manager (`SchedMD/slurm`)](https://github.com/SchedMD/slurm)** [![GitHub stars](https://img.shields.io/github/stars/SchedMD/slurm?style=social&color=white)](https://github.com/SchedMD/slurm/stargazers)  
+- **[Slurm Workload Manager (`SchedMD/slurm`)](https://github.com/SchedMD/slurm)** [![GitHub_Stars](https://img.shields.io/github/stars/SchedMD/slurm?style=social&color=white)](https://github.com/SchedMD/slurm/stargazers)  
   Premier open-source, fault-tolerant, and highly scalable cluster management and job scheduling system powering the majority of the world's top HPC supercomputers and large-scale AI GPU clusters.
 
-- **[Kueue (`kubernetes-sigs/kueue`)](https://github.com/kubernetes-sigs/kueue)** [![GitHub stars](https://img.shields.io/github/stars/kubernetes-sigs/kueue?style=social&color=white)](https://github.com/kubernetes-sigs/kueue/stargazers)  
+- **[Kueue (`kubernetes-sigs/kueue`)](https://github.com/kubernetes-sigs/kueue)** [![GitHub_Stars](https://img.shields.io/github/stars/kubernetes-sigs/kueue?style=social&color=white)](https://github.com/kubernetes-sigs/kueue/stargazers)  
   Kubernetes-native job queueing and resource quota manager that controls when distributed batch, AI/ML, and HPC jobs are admitted, suspended, or preempted across shared clusters.
 
-- **[Spark on Kubernetes Operator (`kubeflow/spark-operator`)](https://github.com/kubeflow/spark-operator)** [![GitHub stars](https://img.shields.io/github/stars/kubeflow/spark-operator?style=social&color=white)](https://github.com/kubeflow/spark-operator/stargazers)  
+- **[Spark on Kubernetes Operator (`kubeflow/spark-operator`)](https://github.com/kubeflow/spark-operator)** [![GitHub_Stars](https://img.shields.io/github/stars/kubeflow/spark-operator?style=social&color=white)](https://github.com/kubeflow/spark-operator/stargazers)  
   Kubernetes operator simplifying the declarative specification, submission, monitoring, and dynamic executor scaling of Apache Spark applications on Kubernetes.
 
-- **[NVIDIA GPU Operator (`NVIDIA/gpu-operator`)](https://github.com/NVIDIA/gpu-operator)** [![GitHub stars](https://img.shields.io/github/stars/NVIDIA/gpu-operator?style=social&color=white)](https://github.com/NVIDIA/gpu-operator/stargazers)  
+- **[NVIDIA GPU Operator (`NVIDIA/gpu-operator`)](https://github.com/NVIDIA/gpu-operator)** [![GitHub_Stars](https://img.shields.io/github/stars/NVIDIA/gpu-operator?style=social&color=white)](https://github.com/NVIDIA/gpu-operator/stargazers)  
   Open-source Kubernetes operator automating the deployment of GPU drivers, container runtimes, DCGM telemetry, and MIG partitioning across compute nodes.
 
-- **[KubeRay (`ray-project/kuberay`)](https://github.com/ray-project/kuberay)** [![GitHub stars](https://img.shields.io/github/stars/ray-project/kuberay?style=social&color=white)](https://github.com/ray-project/kuberay/stargazers)  
+- **[KubeRay (`ray-project/kuberay`)](https://github.com/ray-project/kuberay)** [![GitHub_Stars](https://img.shields.io/github/stars/ray-project/kuberay?style=social&color=white)](https://github.com/ray-project/kuberay/stargazers)  
   Official open-source Kubernetes operator for deploying and managing the full lifecycle of `RayCluster`, `RayJob`, and `RayService` resources with autoscaling and fault tolerance.
 
-- **[dstack (`dstackai/dstack`)](https://github.com/dstackai/dstack)** [![GitHub stars](https://img.shields.io/github/stars/dstackai/dstack?style=social&color=white)](https://github.com/dstackai/dstack/stargazers)  
+- **[dstack (`dstackai/dstack`)](https://github.com/dstackai/dstack)** [![GitHub_Stars](https://img.shields.io/github/stars/dstackai/dstack?style=social&color=white)](https://github.com/dstackai/dstack/stargazers)  
   Open-source, lightweight container orchestrator tailored for AI workloads—unifying GPU provisioning, dev environments, distributed training, and inference across cloud providers and on-prem servers.
 
-- **[Kubeflow Training Operator (`kubeflow/training-operator`)](https://github.com/kubeflow/training-operator)** [![GitHub stars](https://img.shields.io/github/stars/kubeflow/training-operator?style=social&color=white)](https://github.com/kubeflow/training-operator/stargazers)  
+- **[Kubeflow Training Operator (`kubeflow/training-operator`)](https://github.com/kubeflow/training-operator)** [![GitHub_Stars](https://img.shields.io/github/stars/kubeflow/training-operator?style=social&color=white)](https://github.com/kubeflow/training-operator/stargazers)  
   Kubernetes-native operator for running distributed training and fine-tuning jobs across PyTorch (`PyTorchJob`), TensorFlow, MPI, XGBoost, and JAX workers.
 
-- **[Apache YuniKorn (`apache/yunikorn-core`)](https://github.com/apache/yunikorn-core)** [![GitHub stars](https://img.shields.io/github/stars/apache/yunikorn-core?style=social&color=white)](https://github.com/apache/yunikorn-core/stargazers)  
+- **[Apache YuniKorn (`apache/yunikorn-core`)](https://github.com/apache/yunikorn-core)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/yunikorn-core?style=social&color=white)](https://github.com/apache/yunikorn-core/stargazers)  
   Lightweight, universal open-source resource scheduler for Kubernetes and big-data workloads providing hierarchical queues, resource fairness, and high-throughput pod scheduling.
 
-- **[Dask Kubernetes (`dask/dask-kubernetes`)](https://github.com/dask/dask-kubernetes)** [![GitHub stars](https://img.shields.io/github/stars/dask/dask-kubernetes?style=social&color=white)](https://github.com/dask/dask-kubernetes/stargazers)  
+- **[Dask Kubernetes (`dask/dask-kubernetes`)](https://github.com/dask/dask-kubernetes)** [![GitHub_Stars](https://img.shields.io/github/stars/dask/dask-kubernetes?style=social&color=white)](https://github.com/dask/dask-kubernetes/stargazers)  
   Official open-source operator and cluster manager enabling native dynamic scaling of Dask worker pods on Kubernetes clusters.
 
 ## 📈 Star History
